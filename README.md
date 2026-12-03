@@ -9,6 +9,8 @@ AI agents are starting to recommend work to people, find vendors for businesses,
 - **JSON Schema (draft 2020-12):** [`schema/jobs-staffing-v1.schema.json`](schema/jobs-staffing-v1.schema.json), also served at https://heydavidmorales.com/ext/jobs/v1/schema.json
 - **Version:** 1.3.0 · **License:** [CC BY 4.0](LICENSE)
 
+> **Note on OJCP:** I built Jobs & Staffing before I knew about the [Open Job Context Protocol](https://ojcp.dev). OJCP covers how AI agents read job feeds over MCP, and I now contribute to it: the upfront-costs and worker-status parts of this format are proposed there as [#61](https://github.com/ojcp-org/ojcp/pull/61) and [#63](https://github.com/ojcp-org/ojcp/pull/63). If you're publishing jobs for AI agents over MCP, start with OJCP. This repo stays open as a reference for the ideas behind those proposals and for areas OJCP doesn't cover yet, such as AI-agent work and consent-based staffing requests.
+
 ## Why this exists
 
 ### Work is about to run through agents. It should run on honest terms.
